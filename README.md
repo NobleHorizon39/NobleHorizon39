@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey there, I'm NobleHorizon39
 
-<!--
-**NobleHorizon39/NobleHorizon39** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer · R
 
-Here are some ideas to get you started:
+> Hello world, I'm a DevOps engineer. Learning in public. Enjoys writing TypeScript & React. Enjoys language learning and puzzles. 📝
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** `JavaScript` · `Kotlin` · `Python, Go & Rust` · `Swift` · `TypeScript`
+
+### About me
+
+- 🔭 Currently building a local-first app
+- 🌱 Learning Swedish and Greek
+- 💬 Ask me about databases
+
+### Off the clock
+
+- ⚡ I name my servers after Greek gods.
